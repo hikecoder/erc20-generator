@@ -1,7 +1,7 @@
 function shouldBehaveLikeGeneratorCopyright (version) {
   describe('should have', function () {
     const _builtOn = {
-      generator: 'https://vittominacori.github.io/erc20-generator',
+      generator: 'https://bep20.github.io/erc20-generator',
     };
 
     it('a generator value', async function () {
