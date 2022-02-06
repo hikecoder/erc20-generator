@@ -41,7 +41,7 @@
                     <b-list-group-item>
                         <small>
                             created by
-                            <b-link class="text-warning" href="https://vittominacori.github.io/" target="_blank">
+                            <b-link class="text-warning" href="https://bep20.github.io/" target="_blank">
                                 vittominacori
                             </b-link>
                         </small>
@@ -57,7 +57,7 @@
             <b-embed
                     type="iframe"
                     aspect="4by3"
-                    src="https://docs.google.com/forms/d/e/1FAIpQLSe62q73MmB4_irkkI-HF9QWUpdIVDk8c7zF9UMy16g6n-KQbA/viewform?embedded=true"
+                    src="https://docs.google.com/forms/d/e/1FAIp6g6n-KQbA/viewform?embedded=true"
                     allow="accelerometer;autoplay;clipboard-write;encrypted-media;gyroscope;picture-in-picture"
                     allowfullscreen
             ></b-embed>
@@ -70,7 +70,7 @@
             <b-embed
                     type="iframe"
                     aspect="4by3"
-                    src="https://vittominacori.github.io/erc20-generator-terms/"
+                    src="https://bep20.github.io/erc20-generator-terms/"
                     allow="accelerometer;autoplay;clipboard-write;encrypted-media;gyroscope;picture-in-picture"
                     allowfullscreen
             ></b-embed>
