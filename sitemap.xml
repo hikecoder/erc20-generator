@@ -5,17 +5,17 @@
         xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
             http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
     <url>
-        <loc>https://erc20-generator.github.io/erc20-generator/</loc>
+        <loc>https://bep20.github.io/erc20-generator/</loc>
         <changefreq>weekly</changefreq>
         <priority>1.00</priority>
     </url>
     <url>
-        <loc>https://erc20-generator.github.io/erc20-generator/create-token/</loc>
+        <loc>https://bep20.github.io/erc20-generator/create-token/</loc>
         <changefreq>weekly</changefreq>
         <priority>1.00</priority>
     </url>
     <url>
-        <loc>https://erc20-generator.github.io/erc20-generator/docs/</loc>
+        <loc>https://bep20.github.io/erc20-generator/docs/</loc>
         <changefreq>weekly</changefreq>
         <priority>1.00</priority>
     </url>
