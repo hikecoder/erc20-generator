@@ -12,7 +12,7 @@ meta:
     - property: og:description
       content: Create an ERC20 Token in less than a minute with the most used Smart Contract Generator for ERC20 Token. No login. No setup. No coding required.
     - property: og:url
-      content: https://erc20-generator.github.io/erc20-generator/
+      content: https://bep20.github.io/erc20-generator/
 ---
 
 # ERC20 Token Generator - DAPP
@@ -21,8 +21,8 @@ Easily deploy Smart Contract for a Standard, Capped, Mintable, Burnable, Payable
 
 ## Try it
 
-https://erc20-generator.github.io/erc20-generator/
+https://bep20.github.io/erc20-generator/
 
 ## License
 
-Code released under the [MIT License](https://github.com/erc20-generator/erc20-generator/blob/master/LICENSE).
+Code released under the [MIT License](https://github.com/bep20/erc20-generator/blob/master/LICENSE).
